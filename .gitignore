@@ -1,0 +1,4 @@
+test_main
+*.o
+*.out
+a.out
